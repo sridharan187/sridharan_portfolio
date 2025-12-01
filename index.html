@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+        <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <label class="theme-switch">
+            <input type="checkbox" id="toggleDark" />
+            <i class='bx bx-moon'></i>
+        </label>
+<!-- EmailJS SDK -->
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("yIYzX0Vbg4y5pLJAT"); 
+    })();
+  </script>
+
+
+    </head>
+    <body>
+
+        <header class="header">
+            <a href="#" class="logo">My Portfolio</a>
+            <nav class="navbar">
+                <a href="#home" style="--i:1" class="active">Home</a>
+                <a href="#about" style="--i:2">About</a>
+                <a href="#services" style="--i:3">Skill</a>
+                <a href="#projects" style="--i:4">Project</a>
+                <a href="#contact" style="--i:5">Contact</a>
+            </nav>
+        </header>
+
+        <section class="home" id="home">
+            <div class="home-content">
+                <h3 class="fade-in delay-1">Hello It's Me</h3>
+                <h1 class="fade-in delay-2">Sridharan Balamurugan</h1>
+                <h3 class="fade-in delay-3">And I'm a <span class="text"></span></h3>
+                <p class="fade-in delay-4">
+                    I'm a passionate Web Developer and a final year AI & Data Science student who loves blending technology with creativity.
+                    <br>
+                    From crafting responsive front-end designs to building intelligent, data-driven systems
+                </p>
+                <div class="home-scl fade-in delay-5">
+                    <a href="#" style="--i:6"><i class='bx bxl-facebook'></i></a>
+                    <a href="#" style="--i:7"><i class='bx bxl-instagram'></i></a>
+                    <a href="#" style="--i:8"><i class='bx bxl-whatsapp'></i></a>
+                    <a href="#" style="--i:9"><i class='bx bxl-github'></i></a>
+                </div>
+                <a href="#" class="btn-box fade-in delay-6">More About Me</a>
+            </div>
+        </section>
+
+        <section class="about-3d" id="about">
+            <div class="about-3d-content">
+                <img src="code with coffe.jpg" alt="About Image" class="about-3d-image">
+                <div class="about-3d-text">
+                    <h2>About <span>Me</span></h2>
+                    <h4>Full Stack Developer | AI & DS Student</h4>
+                    <p>
+                        I'm a final-year Artificial Intelligence & Data Science student with a strong passion for building full-stack web applications that solve real-world problems.
+                        <br><br>
+                        I love turning complex ideas into interactive and user-friendly digital experiences. With a focus on performance, scalability, and design, I aim to create products that people truly enjoy using.
+                        <br><br>
+                        Currently exploring emerging tech like AI integration in frontend, cloud deployment, and smart UI animations. Let's build something amazing together!
+                    </p>
+                    <a href="#" class="btn-box">More About Me</a>
+                </div>
+            </div>
+        </section>
+<section>
+  <div class="services" id="services">
+    <div class="container">
+      <h1 class="sub-title">My <span>Services</span></h1>
+      <div class="services-list">
+        <div class="service-card">
+          <i class='bx bx-code bx-flip-vertical'></i>
+          <h2>UI/UX Design</h2>
+          <p>Great design is invisible — but unforgettable...</p>
+          <a href="#" class="read">Learn More</a>
+        </div>
+        <div class="service-card">
+          <i class='bx bx-crop bx-flip-vertical'></i>
+          <h2>Web Development</h2>
+          <p>From landing pages to full apps...</p>
+          <a href="#" class="read">Learn More</a>
+        </div>
+        <div class="service-card">
+          <i class='bx bxl-apple'></i>
+          <h2>App Development</h2>
+          <p>Mobile-first apps tailored to user needs...</p>
+          <a href="#" class="read">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section id="skills">
+  <h1 class="sub-title">My <span>Skills</span></h1>
+  <div class="skills-container">
+
+    <!-- Technical Skills -->
+    <div class="technical-skills">
+      <h1 class="heading1">Technical Skills</h1>
+      <div class="Technical-bars">
+        <div class="bar">HTML
+          <div class="progress-line"><span style="width: 95%;"></span></div>
+        </div>
+        <div class="bar">CSS
+          <div class="progress-line"><span style="width: 90%;"></span></div>
+        </div>
+        <div class="bar">JavaScript
+          <div class="progress-line"><span style="width: 80%;"></span></div>
+        </div>
+        <div class="bar">Python
+          <div class="progress-line"><span style="width: 85%;"></span></div>
+        </div>
+        <div class="bar">MySQL
+          <div class="progress-line"><span style="width: 75%;"></span></div>
+        </div>
+       
+        
+        <div class="bar">Git/GitHub
+          <div class="progress-line"><span style="width: 85%;"></span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="professional-skills">
+  <h2 class="heading1">Professional Skills</h2>
+
+  
+
+  <!-- Row 1 -->
+  <div class="radial-row">
+    <div class="radial-bars">
+      <svg viewBox="0 0 200 200">
+        <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+        <circle class="path" style="stroke-dasharray: 565; stroke-dashoffset: 56;"></circle>
+      </svg>
+      <div class="percentage">90%</div>
+      <div class="text">Creativity</div>
+    </div>
+
+    <div class="radial-bars">
+      <svg viewBox="0 0 200 200">
+        <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+        <circle class="path" style="stroke-dasharray: 565; stroke-dashoffset: 198;"></circle>
+      </svg>
+      <div class="percentage">65%</div>
+      <div class="text">Communication</div>
+    </div>
+  </div>
+
+  <!-- Row 2 -->
+  <div class="radial-row">
+    <div class="radial-bars">
+      <svg viewBox="0 0 200 200">
+        <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+        <circle class="path" style="stroke-dasharray: 565; stroke-dashoffset: 141;"></circle>
+      </svg>
+      <div class="percentage">75%</div>
+      <div class="text">Problem Solving</div>
+    </div>
+
+    <div class="radial-bars">
+      <svg viewBox="0 0 200 200">
+        <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+        <circle class="path" style="stroke-dasharray: 565; stroke-dashoffset: 85;"></circle>
+      </svg>
+      <div class="percentage">85%</div>
+      <div class="text">Teamwork</div>
+    </div>
+  </div>
+
+  <!-- Row 3 (centered) -->
+  
+    </div>
+  </div>
+</div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>My Projects</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <style>
+      
+    </style>
+    <script src="https://cdn.emailjs.com/dist/email.min.js" defer></script>
+</head>
+<body>
+    <section id="projects">
+        <h1 class="sub-title">My <span>Projects</span></h1>
+        <div class="projects-container">
+            <!-- Python Tic-Tac-Toe -->
+            <div class="project-item" onclick="openModal('tic-tac-toe')">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8adcb982-712e-441d-b5bd-a6596e71864f.png" 
+                     alt="Python Tic-Tac-Toe Game with AI opponent">
+                <div class="project-overlay">
+                    <h3>Python Tic-Tac-Toe</h3>
+                    <p>Console game with AI opponent</p>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">AI Logic</span>
+                </div>
+            </div>
+
+            <!-- News Website -->
+            <div class="project-item" onclick="openModal('news-website')">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e93f70be-1e7b-490f-b4cf-deb23c6a7414.png" 
+                     alt="Responsive News Website">
+                <div class="project-overlay">
+                    <h3>News Portal</h3>
+                    <p>News aggregator with filtering</p>
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+            </div>
+
+            <!-- Portfolio -->
+            <div class="project-item" onclick="openModal('portfolio')">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/987bb0d3-6edb-4217-88f1-0dc50f9f1067.png" 
+                     alt="Interactive Developer Portfolio">
+                <div class="project-overlay">
+                    <h3>Portfolio</h3>
+                    <p>Interactive showcase</p>
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img id="modalImage" src="" alt="" class="modal-image">
+            <div class="modal-details">
+                <h2 id="modalTitle">Project Title</h2>
+                <div id="modalDescription" class="modal-description"></div>
+                <div class="tech-stack" id="modalTechStack"></div>
+                <div class="modal-links">
+                    <a id="modalLiveLink" href="#" target="_blank" class="btn-box">
+                        <i class='bx bx-link-external'></i> Live Demo
+                    </a>
+                    <a id="modalCodeLink" href="#" target="_blank" class="btn-box btn-outline">
+                        <i class='bx bx-code'></i> View Code
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+ 
+    <!-- Contact Section -->
+
+<section id="contact" class="contact-section">
+    <h1 class="sub-title">Contact <span>Me</span></h1>
+    
+    <div class="contact-container">
+        <!-- Contact Form -->
+       <form id="contact-form">
+  <input type="text" name="name" placeholder="Your Name" required>
+  <input type="email" name="email" placeholder="Your Email" required>
+  <textarea name="message" placeholder="Your Message" required></textarea>
+  <button type="submit">Send</button>
+</form>
+
+
+
+        
+        <!-- Alternative Contact Options -->
+
+    
+    <!-- Resume Download Button -->
+    <div class="resume-download">
+        <h3>Download My Resume</h3>
+        <a href="sridharan_dev.pdf" download class="btn-box">
+            <i class='bx bx-download'></i> Download Resume
+        </a>
+    </div>
+</section>
+
+
+        
+                
+    
+    <script src="script.js"></script>  
+
+        <script src="https://unpkg.com/scrollreveal"></script>
+        <script src="main.js"></script>
+        <!-- Other content like About, Projects, etc. -->
+
+<!-- Floating Hire Me Button -->
+<!-- <a href="#contact" class="hire-me-btn">Hire Me</a> -->
+<!-- Floating Hire Me Button -->
+<!-- <a href="mailto:sridharanbalamurugan@gmail.com" class="hire-me-btn">Hire Me</a> -->
+<!-- <a href="mailto:@gmail.com?subject=Freelance%20Inquiry&body=Hi%20Sridharan%2C%0AI%20loved%20your%20portfolio!" class="hire-me-btn">Hire Me</a> -->
+<!-- Example of a single floating button -->
+<a href="mailto:sridharanbalamurugan@gmail.com?subject=Freelance%20Inquiry&body=Hi%20Sridharan%2C%0AI%20loved%20your%20portfolio!" class="hire-me-btn">Hire Me</a>
+
+<!-- Move this to inside <header> or before closing body tag -->
+<label class="theme-switch">
+    <input type="checkbox" id="toggleDark" />
+    <i class='bx bx-moon'></i>
+</label>
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  <script>
+    emailjs.init("yIYzX0Vbg4y5pLJAT");
+  </script>
+     <!-- In your HTML -->
+   <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+   <script src="js/emailjs-init.js"></script>
+   <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("yIYzX0Vbg4y5pLJAT"); // Replace with your EmailJS public key
+  })();
+</script>
+
+   <script>
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+  e.preventDefault(); // Stop form from refreshing the page
+  const form = e.target;
+
+  fetch('http://localhost:3001/api/contact', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      name: form.name.value,
+      email: form.email.value,
+      message: form.message.value
+    })
+  })
+  .then(res => res.json())
+  .then(data => {
+    if (data.success) {
+      alert('Message sent and stored!');
+      form.reset();
+    } else {
+      alert('Error storing message.');
+    }
+  })
+  .catch(() => alert('Server error.'));
+});
+</script>
+
+    </body>
+</html>
